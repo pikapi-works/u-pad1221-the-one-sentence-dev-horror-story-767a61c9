@@ -1,0 +1,1 @@
+At 2 a.m. the migration finished, the dashboard turned green, and then someone quietly asked why production had exactly one user left: the migration.
